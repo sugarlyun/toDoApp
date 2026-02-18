@@ -14,7 +14,7 @@ plugins {
 }
 
 android {
-    namespace = "org.mifos.core.analytics"
+    namespace = "tyrell.toDoApp.core.analytics"
 }
 
 kotlin {

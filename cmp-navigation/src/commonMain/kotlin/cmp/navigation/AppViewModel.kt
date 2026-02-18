@@ -18,9 +18,9 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import org.mifos.core.data.repository.UserDataRepository
-import org.mifos.core.model.DarkThemeConfig
-import org.mifos.core.model.LanguageConfig
+import tyrell.toDoApp.core.data.repository.UserDataRepository
+import tyrell.toDoApp.core.model.DarkThemeConfig
+import tyrell.toDoApp.core.model.LanguageConfig
 import template.core.base.platform.garbage.GarbageCollectionManager
 import template.core.base.ui.BaseViewModel
 

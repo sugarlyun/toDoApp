@@ -100,12 +100,12 @@ gitLive = "2.4.0"
 aboutLibraries = "13.2.1"
 
 # Desktop Version
-desktopPackageName = "DesktopApp"
-desktopPackageNamespace = "cmp.desktop.app"
+desktopPackageName = "ToDoAppDesktop"
+desktopPackageNamespace = "tyrell.toDoApp"
 desktopPackageVersion = "1.0.0"
 
 # Android Version
-androidPackageNamespace = "cmp.android.app"
+androidPackageNamespace = "tyrell.toDoApp"
 
 #Room
 room = "2.8.4"

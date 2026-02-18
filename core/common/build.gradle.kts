@@ -13,7 +13,7 @@ plugins {
 }
 
 android {
-    namespace = "org.mifos.core.common"
+    namespace = "tyrell.toDoApp.core.common"
 }
 
 kotlin {

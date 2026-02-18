@@ -12,7 +12,7 @@ plugins {
 }
 
 android {
-    namespace = "org.mifos.core.data"
+    namespace = "tyrell.toDoApp.core.data"
     testOptions {
         unitTests {
             isIncludeAndroidResources = true

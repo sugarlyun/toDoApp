@@ -9,7 +9,7 @@
  */
 package cmp.android.app
 
-import org.mifos.core.model.DarkThemeConfig
+import tyrell.toDoApp.core.model.DarkThemeConfig
 
 fun DarkThemeConfig.isDarkMode(
     isSystemDarkMode: Boolean,

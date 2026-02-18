@@ -13,7 +13,7 @@ plugins {
 }
 
 android {
-    namespace = "org.mifos.feature.home"
+    namespace = "tyrell.toDoApp.feature.home"
 }
 
 kotlin {
@@ -38,6 +38,6 @@ kotlin {
 
 compose {
     resources {
-        packageOfResClass = "org.mifos.feature.home.generated.resources"
+        packageOfResClass = "tyrell.toDoApp.feature.home.generated.resources"
     }
 }

@@ -15,7 +15,7 @@ plugins {
 }
 
 android {
-    namespace = "org.mifos.core.network"
+    namespace = "tyrell.toDoApp.core.network"
     defaultConfig {
         consumerProguardFiles("consumer-rules.pro")
     }

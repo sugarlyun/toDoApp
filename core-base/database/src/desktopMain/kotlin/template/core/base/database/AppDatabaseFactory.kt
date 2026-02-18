@@ -23,9 +23,9 @@ import java.io.File
  * that provide appropriate persistence and user access patterns.
  *
  * Platform-specific storage locations:
- * - Windows: %APPDATA%/MifosDatabase
- * - macOS: ~/Library/Application Support/MifosDatabase
- * - Linux: ~/.local/share/MifosDatabase
+ * - Windows: %APPDATA%/ToDoAppDatabase
+ * - macOS: ~/Library/Application Support/ToDoAppDatabase
+ * - Linux: ~/.local/share/ToDoAppDatabase
  *
  * Key features:
  * - Automatic platform detection and directory selection
@@ -62,7 +62,7 @@ class AppDatabaseFactory {
      * @throws ClassNotFoundException if the database implementation class cannot be located
      *
      * Directory creation behavior:
-     * - Automatically creates the MifosDatabase directory if it does not exist
+     * - Automatically creates the ToDoAppDatabase directory if it does not exist
      * - Respects existing directory permissions and structure
      * - Uses platform-appropriate path separators and naming conventions
      *
@@ -104,9 +104,9 @@ class AppDatabaseFactory {
         val os = System.getProperty("os.name").lowercase()
         val userHome = System.getProperty("user.home")
         val appDataDir = when {
-            os.contains("win") -> File(System.getenv("APPDATA"), "MifosDatabase")
-            os.contains("mac") -> File(userHome, "Library/Application Support/MifosDatabase")
-            else -> File(userHome, ".local/share/MifosDatabase")
+            os.contains("win") -> File(System.getenv("APPDATA"), "ToDoAppDatabase")
+            os.contains("mac") -> File(userHome, "Library/Application Support/ToDoAppDatabase")
+            else -> File(userHome, ".local/share/ToDoAppDatabase")
         }
 
         if (!appDataDir.exists()) {

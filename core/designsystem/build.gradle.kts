@@ -17,7 +17,7 @@ android {
     defaultConfig {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
-    namespace = "org.mifos.core.designsystem"
+    namespace = "tyrell.toDoApp.core.designsystem"
 }
 
 kotlin {
@@ -48,5 +48,5 @@ kotlin {
 compose.resources {
     publicResClass = true
     generateResClass = always
-    packageOfResClass = "org.mifos.core.designsystem.generated.resources"
+    packageOfResClass = "tyrell.toDoApp.core.designsystem.generated.resources"
 }

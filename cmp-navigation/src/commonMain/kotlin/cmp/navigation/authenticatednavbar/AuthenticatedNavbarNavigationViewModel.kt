@@ -13,8 +13,8 @@ import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
-import org.mifos.core.data.repository.NetworkMonitor
-import org.mifos.core.model.UserData
+import tyrell.toDoApp.core.data.repository.NetworkMonitor
+import tyrell.toDoApp.core.model.UserData
 import template.core.base.ui.BaseViewModel
 
 internal class AuthenticatedNavbarNavigationViewModel(

@@ -15,7 +15,7 @@ plugins {
 }
 
 android {
-    namespace = "org.mifos.core.database"
+    namespace = "tyrell.toDoApp.core.database"
 }
 
 kotlin {

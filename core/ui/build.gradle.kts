@@ -14,7 +14,7 @@ plugins {
 }
 
 android {
-    namespace = "org.mifos.core.ui"
+    namespace = "tyrell.toDoApp.core.ui"
 }
 
 kotlin {
@@ -54,5 +54,5 @@ dependencies {
 compose.resources {
     publicResClass = true
     generateResClass = always
-    packageOfResClass = "org.mifos.core.ui.generated.resources"
+    packageOfResClass = "tyrell.toDoApp.core.ui.generated.resources"
 }

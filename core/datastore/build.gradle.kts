@@ -12,7 +12,7 @@ plugins {
 }
 
 android {
-    namespace = "org.mifos.core.datastore"
+    namespace = "tyrell.toDoApp.core.datastore"
     defaultConfig {
         consumerProguardFiles("consumer-rules.pro")
     }

@@ -10,7 +10,7 @@
 package cmp.navigation.ui
 
 import kotlinx.collections.immutable.ImmutableList
-import org.mifos.core.ui.NavigationItem
+import tyrell.toDoApp.core.ui.NavigationItem
 
 data class ScaffoldNavigationData(
     val onNavigationClick: (NavigationItem) -> Unit,
