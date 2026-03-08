@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(git -C /Users/lana/Playground/kmp-project-template log --oneline --all)",
+      "Bash(git -C /Users/lana/Playground/kmp-project-template log --all --name-status --oneline)",
+      "Bash(git -C /Users/lana/Playground/kmp-project-template log --all --oneline -- .git/hooks/pre-commit)",
+      "Bash(git -C /Users/lana/Playground/kmp-project-template show ca4ce3c:.git/hooks/pre-commit)",
+      "Bash(git -C /Users/lana/Playground/kmp-project-template log --all --pretty=format:\"%H %ai %s\" -- \"*.gradle*\" \"*.kts\")"
+    ]
+  }
+}
